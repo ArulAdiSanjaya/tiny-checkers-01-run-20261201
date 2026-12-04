@@ -13,9 +13,10 @@ killer + history move ordering, capture quiescence, and a material +
 piece-square evaluation with a trade bonus. It plays the house gauntlet
 through the env at `MAKEFUN_ENV_URL` (`POST /game`, `POST /move`).
 
-Practice trials (local env, house seed varies): Elo ~1150–1280 on the
-practice gauntlet — around the house depth-8 level (rated 1235), with the
-trial clock as the binding constraint.
+Practice trials (local env, house seed varies): Elo 1165–1177 across three
+practice gauntlets at the shipped settings (one earlier 12000-node run hit
+1277 but burned the whole trial clock) — around the house depth-8 level
+(rated 1235), with the trial clock as the binding constraint.
 
 ## Run it
 
